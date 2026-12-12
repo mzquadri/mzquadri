@@ -11,7 +11,7 @@ a visitor sees.
 <!-- AUTO:index:start -->
 | Repository | Language | Last pushed | |
 |---|---|---|---|
-| [`job-docs`](https://github.com/mzquadri/job-docs) | none | today | no description |
+| [`job-docs`](https://github.com/mzquadri/job-docs) | none | yesterday | no description |
 | [`jobhunter`](https://github.com/mzquadri/jobhunter) | Python | 5 weeks ago | Finds AI/ML jobs worth applying to, scores them against your CV, and drafts the cover letter. FastAPI + Next.js + Postgres on Docker Compose. |
 | [`ZQ`](https://github.com/mzquadri/ZQ) | TypeScript | 5 weeks ago | Personal portfolio source with curated, traceable project links and scoped results |
 | [`medico`](https://github.com/mzquadri/medico) | Python | 5 weeks ago | Research training script for multi-label chest X-ray classification across CheXpert, NIH ChestX-ray14 and a pneumonia set, with masked labels and... |
@@ -47,7 +47,7 @@ a visitor sees.
 ## Pushed to most recently
 
 <!-- AUTO:now:start -->
-- **[job-docs](https://github.com/mzquadri/job-docs)**,  <sub>`today`</sub>
+- **[job-docs](https://github.com/mzquadri/job-docs)**,  <sub>`yesterday`</sub>
 - **[jobhunter](https://github.com/mzquadri/jobhunter)**, Finds AI/ML jobs worth applying to, scores them against your CV, and drafts the cover letter <sub>`5 weeks ago`, Python</sub>
 - **[ZQ](https://github.com/mzquadri/ZQ)**, Personal portfolio source with curated, traceable project links and scoped results <sub>`5 weeks ago`, TypeScript</sub>
 <!-- AUTO:now:end -->
