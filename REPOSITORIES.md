@@ -11,13 +11,13 @@ a visitor sees.
 <!-- AUTO:index:start -->
 | Repository | Language | Last pushed | |
 |---|---|---|---|
+| [`mcp-policy-gateway`](https://github.com/mzquadri/mcp-policy-gateway) | Python | today | Runtime policy enforcement and adversarial evaluation for MCP tool calls |
 | [`job-docs`](https://github.com/mzquadri/job-docs) | none | 2 weeks ago | no description |
 | [`jobhunter`](https://github.com/mzquadri/jobhunter) | Python | 8 weeks ago | Finds AI/ML jobs worth applying to, scores them against your CV, and drafts the cover letter. FastAPI + Next.js + Postgres on Docker Compose. |
 | [`ZQ`](https://github.com/mzquadri/ZQ) | TypeScript | 8 weeks ago | Personal portfolio source with curated, traceable project links and scoped results |
 | [`medico`](https://github.com/mzquadri/medico) | Python | 8 weeks ago | Research training script for multi-label chest X-ray classification across CheXpert, NIH ChestX-ray14 and a pneumonia set, with masked labels and... |
 | [`ai-engineering-portfolio`](https://github.com/mzquadri/ai-engineering-portfolio) | HTML | 8 weeks ago | Architecture case studies from AI engineering systems I contributed to, spanning verifiable legal knowledge, document intelligence, AI compliance,... |
 | [`ml_surrogates_for_agent_based_transport_models`](https://github.com/mzquadri/ml_surrogates_for_agent_based_transport_models) <sub>fork</sub> | Python | 8 weeks ago | M.Sc. thesis: Uncertainty Quantification for Machine Learning Models in Transportation Policy Analysis (TUM, 2026). Uncertainty layer over a... |
-| [`mcp-policy-gateway`](https://github.com/mzquadri/mcp-policy-gateway) | Python | 8 weeks ago | Runtime policy enforcement and adversarial evaluation for MCP tool calls |
 | [`Time-Series-Streamflow-Forecasting`](https://github.com/mzquadri/Time-Series-Streamflow-Forecasting) | Python | 8 weeks ago | Forecasting benchmark on a synthetic daily streamflow series: XGBoost loses to predicting yesterday, a ridge model wins, and the original... |
 | [`CNN-Image-Classification-PyTorch`](https://github.com/mzquadri/CNN-Image-Classification-PyTorch) | Python | 8 weeks ago | CIFAR-10 custom CNN reference experiment with tracked evaluation artifacts |
 | [`UQ-Hydrology-Seminar-TUM`](https://github.com/mzquadri/UQ-Hydrology-Seminar-TUM) | Jupyter Notebook | 8 weeks ago | TUM group seminar project on mathematical uncertainty quantification in hydrology |
@@ -47,9 +47,9 @@ a visitor sees.
 ## Pushed to most recently
 
 <!-- AUTO:now:start -->
+- **[mcp-policy-gateway](https://github.com/mzquadri/mcp-policy-gateway)**, Runtime policy enforcement and adversarial evaluation for MCP tool calls <sub>`today`, Python</sub>
 - **[job-docs](https://github.com/mzquadri/job-docs)**,  <sub>`2 weeks ago`</sub>
 - **[jobhunter](https://github.com/mzquadri/jobhunter)**, Finds AI/ML jobs worth applying to, scores them against your CV, and drafts the cover letter <sub>`8 weeks ago`, Python</sub>
-- **[ZQ](https://github.com/mzquadri/ZQ)**, Personal portfolio source with curated, traceable project links and scoped results <sub>`8 weeks ago`, TypeScript</sub>
 <!-- AUTO:now:end -->
 
 ## Writing
